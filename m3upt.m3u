@@ -23,7 +23,7 @@ https://rr.cdnlab.vodafone.pt/shls_VTV_LIVE/LIVE$11/index.m3u8?start=LIVE&end=EN
 #EXTINF:-1 group-title="TV" tvg-id="TVI.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI.png",TVI
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDU6NDg6MjEgQU0maGFzaF92YWx1ZT04TzhvYjEzMkhzV0RHam9NKytBd0tBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9NzU4OTM2ZGItYzZhNC00ZGU1LWExYjYtODNiYTM0ZWVhZGQ4/
+https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDY6MzA6OSBBTSZoYXNoX3ZhbHVlPWtkL0RSaDRnMXBJWklEVmQ1SHZoQkE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1mZTk5YTIyOS03NTZlLTRmMDktYjI4MS1mZWEwZWQzYzIyZjg=/
 
 #EXTINF:-1 group-title="TV" tvg-id="RTP3.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP3.png",RTP 3
 #KODIPROP:inputstream=inputstream.adaptive
@@ -39,7 +39,7 @@ https://rr.cdnlab.vodafone.pt/shls_VTV_LIVE/LIVE$13/index.m3u8?start=LIVE&end=EN
 #EXTINF:-1 group-title="TV" tvg-id="CNN.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNN-Portugal.png",CNN Portugal
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDU6NDg6MjEgQU0maGFzaF92YWx1ZT1TeXljTCtNTkhHZjlsY0lLZXZPNXJnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZTZmMjM0YTMtMTZhOC00MzhmLThiZGQtNDcyZDU2MTZlNWY2/
+https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDY6MzA6MTAgQU0maGFzaF92YWx1ZT02VHpSQkF2dnVnc2FxTkk0YWk4eVlBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MTRiZjBhNjYtOWM5OS00NGI4LThiNDYtNzU3NDMzMmQzZGNh/
 
 #EXTINF:-1 group-title="TV" tvg-id="CNN Brasil" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNN-Brasil.png",CNN Brasil
 #KODIPROP:inputstream=inputstream.adaptive
@@ -89,7 +89,7 @@ https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8|user-age
 #EXTINF:-1 group-title="TV" tvg-id="TVIInt.pt" tvg-logo="https://github.com/LITUATUI/M3UPT/raw/main/logos/TVI-Internacional.png",TVI Internacional
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMy8yMDI2IDU6NDg6MjIgQU0maGFzaF92YWx1ZT1PdmMwTDU0blkxemZYaEhCeUpkL1VnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MDY0MDE5OWQtNjhiYi00Y2Q0LThjYmEtNzBjY2NjODQ3N2I0/
+https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvNC8yMDI2IDY6MzA6MTEgQU0maGFzaF92YWx1ZT1veHhPY21UV0xrNCtNRldJekNtZGpBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9NzlmMDY3MWEtM2JjMS00ZGJmLTg5MzUtNzM4MGY3Y2VkM2Y4/
 
 #EXTINF:-1 group-title="TV" tvg-id="TVIFiccao.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI-Ficção.png",TVI Ficção
 #KODIPROP:inputstream=inputstream.adaptive
